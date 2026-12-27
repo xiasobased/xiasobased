@@ -57,5 +57,3 @@
     <img src="assets/lace-light.png" width="100%" alt="">
   </picture>
 </p>
-
-<p align="center"><sub>Stamps are cropped and dithered fan-made pieces; game and manga art belongs to its authors.<br>Creeper still: Xbox México, <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Creeper_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, modified.</sub></p>
